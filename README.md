@@ -4,7 +4,7 @@
 
 A personal demonstration project by [Vladimir Gaus](https://vladimirgaus.de/), connecting accounts-payable processes with structured data analysis and internal control concepts.
 
-> **Publication status:** Version 1.0 workbook inspected; verified technical documentation available. The workbook is withheld pending metadata cleanup and publication review. This repository is not a production accounting system.
+> **Publication status:** Version 1.0 workbook inspected; verified technical documentation available. The sanitized publication copy has passed structural and metadata checks, and publication rights have been confirmed. Binary upload is pending. This repository is not a production accounting system.
 
 ## Business objective
 
@@ -51,7 +51,7 @@ This diagram summarizes the verified logical workflow. See [Architecture](docs/a
 
 ## Project artifacts
 
-- [Workbook](workbook/README.md) — pending review and publication
+- [Workbook](workbook/README.md) — reviewed and approved; binary upload pending
 - [Sample data](sample-data/README.md) — reserved for fictional examples
 - [Screenshots](assets/screenshots/README.md) — pending review and publication
 
