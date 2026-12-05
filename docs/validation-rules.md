@@ -1,14 +1,17 @@
-# Validation rules
+# Implemented validation rules
 
-The following conceptual rules reflect the project description and define review objectives. Exact Excel formulas, tolerances, rounding and exceptions remain to be verified.
+Source: formulas inspected in the version 1.0 workbook, especially Rechnungen columns J, K and N:Q.
 
-| Rule | Review objective | Expected exception |
-| --- | --- | --- |
-| VR-01 | Match the invoice reference to a purchase order | Missing or inconsistent order reference |
-| VR-02 | Screen for potential duplicate invoice numbers within the relevant supplier context | Potential duplicate |
-| VR-03 | Compare recorded amounts with the expected amounts | Amount discrepancy |
-| VR-04 | Compare recorded VAT with expected VAT using the applicable configured rate and rounding | VAT discrepancy |
-| VR-05 | Assess due dates against an explicit review date | Due soon or overdue |
+| Rule | Implemented behavior |
+| --- | --- |
+| Gross amount (J) | Net amount plus recorded VAT, rounded to two decimals |
+| Due date (K) | Invoice date plus supplier payment term, using XLOOKUP |
+| Duplicate check (N) | COUNTIFS on supplier ID and invoice number; more than one match returns DUBLETTE |
+| Order check (O) | Ordered checks for missing input, missing order, wrong supplier, inactive supplier, not delivered, net amount difference greater than EUR 0.01, multiple invoices referencing the order |
+| Due-date status (P) | Payment date takes priority; otherwise missing due date, overdue, due today or open, based on TODAY |
+| Overall status (Q) | First non-OK duplicate or order result; then missing required inputs, VAT mismatch (two-decimal rounding), inconsistent payment status/date; otherwise OK |
 
-## Limitations
-A review flag indicates a need for assessment, not proof of fraud or an accounting error. Partial deliveries, credit notes, discounts, rounding, different VAT treatments and payment terms may require additional rules. This demonstration is not a tax-compliance or automated payment-approval system.
+The order sheet checks whether the supplier is active. The exception log retrieves invoice number and overall status and calculates follow-up status using TODAY.
+
+## Boundaries
+The overall status reports the first applicable exception, not every possible exception. The VAT calculation checks arithmetic using the entered rate, not whether the rate is legally correct. The simplified due-date calculation does not account for all contractual or legal rules. A payment date drives due status even if processing status is inconsistent; the overall check separately flags that inconsistency. The model is not a payment authorization system.
