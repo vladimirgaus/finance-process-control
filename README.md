@@ -51,7 +51,7 @@ This diagram summarizes the verified logical workflow. See [Architecture](docs/a
 
 ## Project artifacts
 
-- [Download workbook (XLSX)](https://github.com/vladimirgaus/finance-process-control/raw/main/workbook/Finance_Process_Control_v1.0_Public.xlsx) — published and checksum-verified (47,492 bytes)
+- [Download workbook (XLSX)](https://github.com/vladimirgaus/finance-process-control/raw/v1.0.0/workbook/Finance_Process_Control_v1.0_Public.xlsx) — version v1.0.0, published and checksum-verified (47,492 bytes)
 - [Workbook metadata and checksum](workbook/README.md) — verification details
 - [Sample data](sample-data/README.md) — reserved for fictional examples
 - [Screenshots](assets/screenshots/README.md) — pending review and publication
