@@ -64,6 +64,12 @@ The original workbook contains 10/10 passing formula-driven tests in its saved s
 
 Only reviewed fictional or appropriately anonymized data may be published. This educational project does not replace professional accounting software, legal or tax-compliance review, or payment authorization. No license for reuse has been granted in this repository at this stage.
 
+## Citation
+
+For references to this educational project, see [CITATION.cff](CITATION.cff). Please identify the version used.
+
+Gaus, V. (2026). *Finance Process Control* (Version 1.0.0) [Computer software]. [GitHub](https://github.com/vladimirgaus/finance-process-control/tree/v1.0.0).
+
 ## Author
 
 **Vladimir Gaus** — Business Administration Trainee | Finance & Accounting | Data Analytics
