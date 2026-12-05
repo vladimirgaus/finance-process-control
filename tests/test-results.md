@@ -27,4 +27,4 @@ Saved snapshot: 16 invoices, 9 without exception, 7 with exception, 2 paid, 6 ov
 
 ## Limitations
 
-This is a static workbook inspection and independent reconstruction of relevant formulas, not a fresh Microsoft Excel calculation or full regression suite. The additional proposed acceptance cases in [test-cases.md](test-cases.md) have not all been executed. The original workbook is withheld pending metadata cleanup and publication review.
+This is a static workbook inspection and independent reconstruction of relevant formulas, not a fresh Microsoft Excel calculation or full regression suite. The additional proposed acceptance cases in [test-cases.md](test-cases.md) have not all been executed. The original workbook remains unpublished. The sanitized version 1.0 publication copy is available in the [workbook directory](../workbook/README.md); the downloaded file matches the approved SHA-256 checksum. It retains ten passing saved test results. T11 was not rerun in the publication copy.
