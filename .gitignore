@@ -1,0 +1,11 @@
+# Excel temporary lock files
+~$*
+# Local secrets and environment files
+.env
+.env.*
+# Local private working files
+private/
+local/
+# Operating system artifacts
+.DS_Store
+Thumbs.db
