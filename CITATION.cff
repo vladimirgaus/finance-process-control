@@ -1,0 +1,19 @@
+cff-version: "1.2.0"
+message: "If you reference this project, please cite it using the metadata below."
+title: "Finance Process Control"
+authors:
+  - family-names: "Gaus"
+    given-names: "Vladimir"
+version: "1.0.0"
+date-released: "2026-12-05"
+type: software
+repository-code: "https://github.com/vladimirgaus/finance-process-control"
+url: "https://github.com/vladimirgaus/finance-process-control/tree/v1.0.0"
+abstract: "An Excel-based educational demonstration of accounts payable review, purchase order matching, duplicate invoice detection, VAT arithmetic checks, payment deadline monitoring, exception tracking and management reporting using fictional business data."
+keywords:
+  - "Microsoft Excel"
+  - "accounts payable"
+  - "invoice verification"
+  - "internal controls"
+  - "financial reporting"
+  - "business process control"
