@@ -1,21 +1,26 @@
-# Conceptual architecture
+# Workbook architecture
 
-The project is an Excel-based learning and demonstration prototype for invoice verification.
+Source: original Finance Process Control version 1.0 demonstration workbook, saved 2026-10-10, inspected 2026-12-05.
+
+| Sheet | Purpose | Data rows | Formula cells |
+| --- | --- | ---: | ---: |
+| Dashboard | KPIs and two charts | — | 17 |
+| Rechnungen | Invoice validation | 16 | 96 |
+| Bestellungen | Purchase orders | 15 | 45 |
+| Lieferanten | Supplier master data | 12 | 0 |
+| Prüfprotokoll | Manual exception tracking | 6 | 18 |
+| Dokumentation | Project notes and tests | 10 regular + 1 change test | 21 |
+| Total | | | 197 |
 
 ```mermaid
 flowchart LR
-  A[Supplier data] --> D[Invoice review]
-  B[Purchase order data] --> D
-  C[Invoice data] --> D
-  D --> E[Validation flags]
-  E --> F[Manual review]
-  E --> G[Management reporting]
+  A[Lieferanten] --> B[Bestellungen]
+  A --> C[Rechnungen]
+  B --> C
+  C --> D[Prüfprotokoll]
+  C --> E[Dashboard]
+  D --> E
+  C --> F[Dokumentation: tests]
 ```
 
-## Logical layers
-1. Input: supplier master data, purchase orders and invoices.
-2. Validation: matching, duplicate screening, amount and VAT checks, due-date monitoring.
-3. Review: exception visibility and human assessment.
-4. Reporting: aggregated indicators and visualizations.
-
-This diagram is a logical description of the reported project scope, not a verified map of workbook tabs, formulas or automation. The original workbook must be inspected to document the implemented architecture.
+Four structured tables and named ranges support lookup and data validation. The workbook uses XLOOKUP, IF, COUNTIF, COUNTIFS, SUMIFS, ROUND and TODAY, among other functions. The exception log is manually editable and is not an immutable audit trail. No ERP integration or automatic payment execution is implemented.
