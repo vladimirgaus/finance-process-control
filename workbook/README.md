@@ -1,3 +1,3 @@
 # Workbook
 
-The original Excel workbook is not published yet. Before publication, review visible and hidden sheets, formulas, defined names, document properties, external connections and links, comments, macros and any confidential or personal data. Confirm publication rights. Add a sanitized copy and version information only after review.
+Version 1.0 was inspected on 2026-12-05. It contains six worksheets, four tables, two charts and 197 formula cells. The workbook documents fictional business data. The original file is not published because it contains local user and path metadata and embedded printer settings. A publication copy must be cleaned and reviewed, and publication rights confirmed, before uploading. The original is unchanged.
