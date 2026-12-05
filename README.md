@@ -4,7 +4,7 @@
 
 A personal demonstration project by [Vladimir Gaus](https://vladimirgaus.de/), connecting accounts-payable processes with structured data analysis and internal control concepts.
 
-> **Publication status:** Documentation available. The original workbook, sample dataset and test evidence are pending review. This repository is not a production accounting system.
+> **Publication status:** Version 1.0 workbook inspected; verified technical documentation available. The workbook is withheld pending metadata cleanup and publication review. This repository is not a production accounting system.
 
 ## Business objective
 
@@ -12,7 +12,7 @@ Support the review of incoming invoices by identifying inconsistencies and poten
 
 ## Project scope
 
-The author's project description reports 12 fictional suppliers, 15 purchase orders and 16 incoming invoices, along with a management dashboard.
+The inspected version 1.0 workbook contains 12 suppliers, 15 purchase orders, 16 invoices, 6 exception records, 6 worksheets, 4 structured tables, 197 formula cells and 2 charts. The workbook describes the business data as fictional.
 
 | Capability | Business purpose |
 | --- | --- |
@@ -34,7 +34,7 @@ flowchart TD
   D --> F[Management reporting]
 ```
 
-This diagram represents the conceptual workflow, not a verified map of the implemented workbook.
+This diagram summarizes the verified logical workflow. See [Architecture](docs/architecture.md) for the actual worksheets.
 
 ## Documentation
 
@@ -42,11 +42,11 @@ This diagram represents the conceptual workflow, not a verified map of the imple
 | --- | --- |
 | [Business requirements](docs/business-requirements.md) | Functional objectives and acceptance criteria |
 | [Architecture](docs/architecture.md) | Logical workflow and system boundaries |
-| [Data model](docs/data-model.md) | Conceptual entities and relationships |
-| [Validation rules](docs/validation-rules.md) | Review objectives and exceptions |
+| [Data model](docs/data-model.md) | Implemented tables and relationships |
+| [Validation rules](docs/validation-rules.md) | Implemented formula rules and exceptions |
 | [User guide](docs/user-guide.md) | Proposed review workflow |
 | [Acceptance test cases](tests/test-cases.md) | Ten proposed verification scenarios |
-| [Test results](tests/test-results.md) | Reported results and current verification status |
+| [Test results](tests/test-results.md) | Original tests and independent reconstruction |
 | [Changelog](CHANGELOG.md) | Publication history |
 
 ## Project artifacts
@@ -57,7 +57,7 @@ This diagram represents the conceptual workflow, not a verified map of the imple
 
 ## Quality assurance
 
-The existing portfolio description reports 10 of 10 function tests passed in the original demonstration. This result has not yet been independently verified against original test evidence. The ten proposed repository acceptance cases have not yet been executed.
+The original workbook contains 10/10 passing formula-driven tests in its saved snapshot dated 2026-10-10. An independent Python reconstruction reproduced all ten expected results and all 64 cached invoice validation statuses. The additional dynamic change test T11 was reproduced in memory: changing the net amount of R0005 from EUR 780 to EUR 790 reduces the passing count to 9/10; the original inputs yield 10/10. This is not a fresh Microsoft Excel calculation or a full regression suite. The proposed additional acceptance cases have not all been executed. See [test results](tests/test-results.md).
 
 ## Privacy and limitations
 
